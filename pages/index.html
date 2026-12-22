@@ -346,18 +346,18 @@
 <!-- ===== VỀ CHÚNG TÔI (thiết kế lại 22/12/2026) ===== -->
 <style>
 .about247{position:relative;padding:92px 0 96px;overflow:hidden;background:#FBF5DF;background-image:radial-gradient(ellipse 60% 50% at 6% 0%,rgba(214,167,60,.15),transparent 70%),radial-gradient(ellipse 55% 45% at 100% 100%,rgba(214,167,60,.12),transparent 70%)}
-.about247 .a-inner{max-width:1180px;margin:0 auto;padding:0 48px;display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.about247 .a-inner{max-width:1280px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:1.18fr .82fr;gap:56px;align-items:center}
 .about247 .a-photos{position:relative;padding:0 0 56px 0}
-.about247 .a-main{position:relative;width:78%;aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 22px 22px;box-shadow:0 26px 50px rgba(84,39,9,.20)}
+.about247 .a-main{position:relative;width:86%;aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 22px 22px;box-shadow:0 26px 50px rgba(84,39,9,.20)}
 .about247 .a-main img,.about247 .a-small img{width:100%;height:100%;object-fit:cover;display:block}
 .about247 .a-main::after{content:"";position:absolute;inset:14px;border:1.5px solid rgba(214,167,60,.85);border-radius:999px 999px 16px 16px;pointer-events:none}
-.about247 .a-frame{position:absolute;top:34px;left:34px;width:78%;aspect-ratio:4/5;border:1.5px solid #D6A73C;border-radius:999px 999px 22px 22px;pointer-events:none}
-.about247 .a-small{position:absolute;right:0;bottom:0;width:46%;aspect-ratio:4/5;overflow:hidden;border-radius:18px;border:6px solid #FBF5DF;box-shadow:0 20px 42px rgba(84,39,9,.22)}
+.about247 .a-frame{position:absolute;top:34px;left:34px;width:86%;aspect-ratio:4/5;border:1.5px solid #D6A73C;border-radius:999px 999px 22px 22px;pointer-events:none}
+.about247 .a-small{position:absolute;right:0;bottom:0;width:50%;aspect-ratio:4/5;overflow:hidden;border-radius:18px;border:6px solid #FBF5DF;box-shadow:0 20px 42px rgba(84,39,9,.22)}
 .about247 .a-badge{position:absolute;left:-6px;bottom:64px;background:#542709;color:#FBF5DF;border-radius:16px;padding:14px 20px;text-align:center;box-shadow:0 16px 34px rgba(84,39,9,.30)}
 .about247 .a-badge b{display:block;font-family:"Beautique Display","Playfair Display",serif;font-weight:400;font-size:30px;line-height:1;color:#D6A73C}
 .about247 .a-badge span{font-size:12px;letter-spacing:1.6px;text-transform:uppercase}
 .about247 .a-kicker{font-family:"Beautique Display","Playfair Display",serif;font-style:italic;font-size:26px;color:#D6A73C;margin:0 0 8px}
-.about247 h2{font-family:"Beautique Display","Playfair Display",serif;font-weight:400;font-size:52px;line-height:1.14;color:#542709;margin:0 0 16px}
+.about247 h2{font-family:"Beautique Display","Playfair Display",serif;font-weight:400;font-size:48px;line-height:1.14;color:#542709;margin:0 0 16px}
 .about247 .a-quote{font-size:18px;font-style:italic;color:#7a5a3a;margin:0 0 18px}
 .about247 .a-line{width:96px;height:2px;background:#D6A73C;margin:0 0 22px;position:relative}
 .about247 .a-line::after{content:"";position:absolute;right:-14px;top:-3px;width:8px;height:8px;border-radius:50%;background:#542709}
@@ -375,19 +375,44 @@
 @media(max-width:900px){
 .about247{padding:64px 0 72px}
 .about247 .a-inner{grid-template-columns:1fr;gap:52px;padding:0 24px}
-.about247 .a-photos{max-width:440px;margin:0 auto;width:100%}
+.about247 .a-photos{max-width:520px;margin:0 auto;width:100%}
 .about247 h2{font-size:40px}
 .about247 .a-cards{grid-template-columns:repeat(3,1fr);gap:10px}
 .about247 .a-card b{font-size:17px}
 .about247 .a-card span{font-size:12px}
 }
+/* slider anh tu luot */
+.about247 .a-main img,.about247 .a-small img{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover;opacity:0;transition:opacity 1s ease;transform:scale(1.04)}
+.about247 .a-main img.on,.about247 .a-small img.on{opacity:1;transform:scale(1);transition:opacity 1s ease,transform 3.4s ease}
+.about247 .a-main::after{z-index:2}
+.about247 .a-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:38px;height:38px;border-radius:50%;border:1.5px solid rgba(214,167,60,.9);background:rgba(84,39,9,.45);color:#FBF5DF;font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .25s;padding:0}
+.about247 .a-nav:hover{background:rgba(214,167,60,.9);color:#542709}
+.about247 .a-prev{left:22px}.about247 .a-next{right:22px}
+.about247 .a-dots{position:absolute;left:0;right:0;bottom:24px;z-index:3;display:flex;gap:8px;justify-content:center}
+.about247 .a-dots button{width:9px;height:9px;border-radius:50%;border:1.5px solid #D6A73C;background:rgba(251,245,223,.35);cursor:pointer;padding:0;transition:all .3s}
+.about247 .a-dots button.on{background:#D6A73C;width:26px;border-radius:99px}
+@media(max-width:900px){.about247 .a-nav{width:32px;height:32px;font-size:17px}.about247 .a-prev{left:14px}.about247 .a-next{right:14px}.about247 .a-dots{bottom:18px}}
 </style>
 <section class="about247">
  <div class="a-inner">
   <div class="a-photos">
    <div class="a-frame"></div>
-   <div class="a-main"><img src="/thumbs/558x602x1/upload/photo/2026/05/22/e7457c516973e82db162-1779445603.jpg.webp" alt="Không gian Spa 24/7 Home Massage" loading="lazy"></div>
-   <div class="a-small"><img src="/thumbs/558x602x1/upload/photo/2026/05/22/2aoboqybu0xwvr78z6ogsxix5ardhoyi1lcp8laa-1779445574.jpg.webp" alt="Khách hàng tại Spa 24/7 Home Massage" loading="lazy"></div>
+   <div class="a-main" id="aboutSlider">
+     <img class="on" src="/thumbs/558x602x1/upload/photo/2026/05/22/e7457c516973e82db162-1779445603.jpg.webp" alt="Không gian Spa 24/7 Home Massage">
+     <img src="/upload/photo/2026/05/20/17782150752698404290316721621256g2147038751809833313cff825486ce33807597de1ce8063e48d-1779230952.jpg" alt="Gội đầu dưỡng sinh tại Spa 24/7 Home Massage" loading="lazy">
+     <img src="/thumbs/558x602x1/upload/photo/2026/05/22/2aoboqxtuw2ymqdr448rjg9vuhucrodc5rssmbs0-1779445574.jpg.webp" alt="Khách hàng thư giãn tại Spa 24/7 Home Massage" loading="lazy">
+     <img src="/thumbs/558x602x1/upload/photo/2026/05/22/anh-chup-man-hinh-2026-05-22-luc-172314-1779445496.png.webp" alt="Không gian ấm cúng Spa 24/7 Home Massage" loading="lazy">
+     <img src="/thumbs/558x602x1/upload/photo/2026/05/22/anh-chup-man-hinh-2026-05-22-luc-172333-1779445496.png.webp" alt="Khách hàng tại Spa 24/7 Home Massage" loading="lazy">
+     <button class="a-nav a-prev" type="button" aria-label="Ảnh trước">&#8249;</button>
+     <button class="a-nav a-next" type="button" aria-label="Ảnh tiếp theo">&#8250;</button>
+     <div class="a-dots"></div>
+    </div>
+   <div class="a-small" id="aboutSliderSmall">
+     <img class="on" src="/thumbs/558x602x1/upload/photo/2026/05/22/2aoboqybu0xwvr78z6ogsxix5ardhoyi1lcp8laa-1779445574.jpg.webp" alt="Khách hàng tại Spa 24/7 Home Massage">
+     <img src="/thumbs/558x602x1/upload/photo/2026/05/22/anh-chup-man-hinh-2026-05-22-luc-172333-1779445496.png.webp" alt="Không gian Spa 24/7 Home Massage" loading="lazy">
+     <img src="/thumbs/558x602x1/upload/photo/2026/05/22/2aoboqxtuw2ymqdr448rjg9vuhucrodc5rssmbs0-1779445574.jpg.webp" alt="Khách hàng thư giãn tại Spa 24/7 Home Massage" loading="lazy">
+     <img src="/thumbs/558x602x1/upload/photo/2026/05/22/e7457c516973e82db162-1779445603.jpg.webp" alt="Không gian Spa 24/7 Home Massage" loading="lazy">
+    </div>
    <div class="a-badge"><b>24/7</b><span>Mở cửa</span></div>
   </div>
   <div class="a-text">
@@ -411,6 +436,24 @@
   </div>
  </div>
 </section>
+<script>
+(function(){
+ var main=document.getElementById('aboutSlider'); if(!main) return;
+ var imgs=main.querySelectorAll('img'), dotsBox=main.querySelector('.a-dots'), i=0, timer=null;
+ imgs.forEach(function(_,k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ảnh '+(k+1));if(k===0)b.className='on';b.onclick=function(){go(k);restart();};dotsBox.appendChild(b);});
+ var dots=dotsBox.querySelectorAll('button');
+ function go(n){imgs[i].classList.remove('on');dots[i].classList.remove('on');i=(n+imgs.length)%imgs.length;imgs[i].classList.add('on');dots[i].classList.add('on');}
+ function restart(){clearInterval(timer);timer=setInterval(function(){go(i+1);},3000);}
+ main.querySelector('.a-prev').onclick=function(){go(i-1);restart();};
+ main.querySelector('.a-next').onclick=function(){go(i+1);restart();};
+ main.addEventListener('mouseenter',function(){clearInterval(timer);});
+ main.addEventListener('mouseleave',restart);
+ restart();
+ var small=document.getElementById('aboutSliderSmall');
+ if(small){var simgs=small.querySelectorAll('img'),j=0;
+  setTimeout(function(){setInterval(function(){simgs[j].classList.remove('on');j=(j+1)%simgs.length;simgs[j].classList.add('on');},3000);},1500);}
+})();
+</script>
 
 <!-- ===== VIDEO CHỮA LÀNH (thêm 22/12/2026) =====
      VIDEO_URL: thay link YouTube placeholder bên dưới bằng link video thật của Thông. -->
