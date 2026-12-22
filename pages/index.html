@@ -382,13 +382,10 @@
 /* slider anh tu luot */
 .about247 .a-main img,.about247 .a-small img{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover;opacity:0;transition:opacity 1s ease;transform:scale(1.04)}
 .about247 .a-main img.on,.about247 .a-small img.on{opacity:1;transform:scale(1);transition:opacity 1s ease,transform 3.4s ease}
-.about247 .a-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(214,167,60,.9);background:rgba(84,39,9,.45);color:#FBF5DF;font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .25s;padding:0}
-.about247 .a-nav:hover{background:rgba(214,167,60,.9);color:#542709}
-.about247 .a-prev{left:22px}.about247 .a-next{right:22px}
 .about247 .a-dots{position:absolute;left:0;right:0;bottom:24px;z-index:3;display:flex;gap:8px;justify-content:center}
 .about247 .a-dots button{width:9px;height:9px;border-radius:50%;border:1.5px solid #D6A73C;background:rgba(251,245,223,.35);cursor:pointer;padding:0;transition:all .3s}
 .about247 .a-dots button.on{background:#D6A73C;width:26px;border-radius:99px}
-@media(max-width:900px){.about247 .a-nav{width:32px;height:32px;font-size:17px}.about247 .a-prev{left:14px}.about247 .a-next{right:14px}.about247 .a-dots{bottom:18px}}
+@media(max-width:900px){.about247 .a-dots{bottom:18px}}
 </style>
 <section class="about247">
  <div class="a-inner">
@@ -399,8 +396,6 @@
      <img src="/thumbs/558x602x1/upload/photo/2026/05/22/2aoboqxtuw2ymqdr448rjg9vuhucrodc5rssmbs0-1779445574.jpg.webp" alt="Khách hàng thư giãn tại Spa 24/7 Home Massage" loading="lazy">
      <img src="/thumbs/558x602x1/upload/photo/2026/05/22/anh-chup-man-hinh-2026-05-22-luc-172314-1779445496.png.webp" alt="Không gian ấm cúng Spa 24/7 Home Massage" loading="lazy">
      <img src="/thumbs/558x602x1/upload/photo/2026/05/22/anh-chup-man-hinh-2026-05-22-luc-172333-1779445496.png.webp" alt="Khách hàng tại Spa 24/7 Home Massage" loading="lazy">
-     <button class="a-nav a-prev" type="button" aria-label="Ảnh trước">&#8249;</button>
-     <button class="a-nav a-next" type="button" aria-label="Ảnh tiếp theo">&#8250;</button>
      <div class="a-dots"></div>
     </div>
    <div class="a-small" id="aboutSliderSmall">
@@ -440,8 +435,6 @@
  var dots=dotsBox.querySelectorAll('button');
  function go(n){imgs[i].classList.remove('on');dots[i].classList.remove('on');i=(n+imgs.length)%imgs.length;imgs[i].classList.add('on');dots[i].classList.add('on');}
  function restart(){clearInterval(timer);timer=setInterval(function(){go(i+1);},3000);}
- main.querySelector('.a-prev').onclick=function(){go(i-1);restart();};
- main.querySelector('.a-next').onclick=function(){go(i+1);restart();};
  main.addEventListener('mouseenter',function(){clearInterval(timer);});
  main.addEventListener('mouseleave',restart);
  restart();
