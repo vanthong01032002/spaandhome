@@ -1,0 +1,35 @@
+<footer><div class="container">
+  <div class="foot-grid">
+    <div>
+      <h4>Full House Spa</h4>
+      <p>Địa chỉ: <%= site.address %></p>
+      <p>Điện thoại: <a href="tel:<%= site.hotlineRaw %>" style="display:inline"><%= site.hotline %> - <%= site.hotline %></a></p>
+      <p>Email: <%= site.email %></p>
+      <p>Website: https://www.fullhousespa.com</p>
+      <p>Mạng xã hội:</p>
+    </div>
+    <div>
+      <h4>Chính sách quy định</h4>
+      <a href="/lien-he">Bảo trì định kỳ</a>
+      <a href="/lien-he">Chính sách bảo hành</a>
+    </div>
+    <div>
+      <h4>Danh mục</h4>
+      <a href="/">Trang Chủ</a>
+      <a href="/gioi-thieu">Giới Thiệu</a>
+      <a href="/dich-vu">Dịch Vụ</a>
+      <a href="/album">Album Ảnh</a>
+      <a href="/tin-tuc">Blog</a>
+      <a href="/lien-he">Liên Hệ</a>
+    </div>
+  </div>
+  <div class="copy">Copyright © Full House Spa. All rights reserved. Designed by Nasani</div>
+</div></footer>
+<a class="hotline-bar" href="tel:<%= site.hotlineRaw %>">☎ Hotline: <%= site.hotline %></a>
+<div class="float-btns">
+  <a class="float-zalo" href="https://zalo.me/<%= site.hotlineRaw %>" target="_blank" rel="noopener" title="Zalo chat: <%= site.hotlineRaw %>">Zalo</a>
+  <a class="float-msg" href="/lien-he" title="Messenger: Full House Spa">✉</a>
+  <a class="float-call" href="tel:<%= site.hotlineRaw %>" title="Liên hệ với chúng tôi">☎</a>
+</div>
+</body>
+</html>

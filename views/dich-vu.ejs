@@ -1,0 +1,19 @@
+<%- include('partials/header') %>
+<div class="page-hero"><h1>Dịch vụ</h1><p class="crumb">Trang chủ / Dịch vụ</p></div>
+<section><div class="container">
+  <div class="svc-grid">
+    <% site.services.forEach(function(s,i){ %>
+    <article class="svc-card">
+      <img src="<%= s.img %>" alt="<%= s.name %>" loading="lazy">
+      <div class="svc-body">
+        <div class="blog-meta"><span><%= i<2 ? '22/5/2026' : '21/5/2026' %></span></div>
+        <h3><%= s.name %></h3>
+        <% if(s.desc){ %><p class="svc-desc"><%= s.desc %></p><% } %>
+        <p class="svc-price"><%= s.price %></p>
+        <a href="/lien-he" style="color:var(--brown3);font-weight:500">Xem thêm &gt;&gt;</a>
+      </div>
+    </article>
+    <% }) %>
+  </div>
+</div></section>
+<%- include('partials/footer') %>

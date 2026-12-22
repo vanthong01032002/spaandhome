@@ -1,0 +1,9 @@
+<%- include('partials/header') %>
+<div class="page-hero"><h1>Album</h1><p class="crumb">Trang chủ / Album</p></div>
+<section><div class="container">
+  <div class="album-grid">
+    <% for(let i=1;i<=7;i++){ %><img src="/images/album/album-<%= i %>.webp" alt="Album Full House Spa <%= i %>" loading="lazy"><% } %>
+    <img src="/images/gioi-thieu.jpg" alt="Full House Spa" loading="lazy">
+  </div>
+</div></section>
+<%- include('partials/footer') %>

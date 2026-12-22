@@ -1,0 +1,32 @@
+<%- include('partials/header') %>
+<div class="page-hero"><h1>Liên hệ</h1><p class="crumb">Trang chủ / Liên hệ</p></div>
+<section><div class="container">
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h2 class="serif" style="font-size:34px;color:var(--brown);margin-bottom:16px">FULL HOUSE SPA – Địa Chỉ Dưỡng Sinh, Massage Body Quận 1</h2>
+      <p>Nếu bạn đang tìm kiếm một địa chỉ dưỡng sinh và massage body Quận 1 chuyên nghiệp, sở hữu không gian chuẩn Hàn Quốc tinh tế cùng dịch vụ tận tâm, Full House Spa chính là lựa chọn lý tưởng. Spa luôn sẵn sàng tư vấn, hỗ trợ đặt lịch và đồng hành cùng bạn trong hành trình chăm sóc sức khỏe, tái tạo năng lượng và thư giãn cơ thể chuyên sâu.</p>
+      <p><b>Địa chỉ:</b> 27A Hồ Hảo Hớn, Cầu Ông Lãnh, TP.HCM</p>
+      <p><b>Hotline:</b> <a href="tel:<%= site.hotlineRaw %>"><%= site.hotline %></a></p>
+      <p><b>Email:</b> <%= site.email %></p>
+      <p><b>Fanpage:</b> Full House Spa - House of Beauty</p>
+      <p><b>Website:</b> fullhousespa.com</p>
+      <p><b>Giờ mở cửa:</b> 9h00 – 22h00 (tất cả các ngày trong tuần)</p>
+      <p>Khách hàng có thể liên hệ trực tiếp qua hotline, nhắn tin fanpage hoặc đặt lịch trên website để được sắp xếp khung giờ phù hợp.</p>
+    </div>
+    <div>
+      <h2 class="serif" style="font-size:34px;color:var(--brown);margin-bottom:16px">ĐẶT LỊCH HẸN</h2>
+      <form class="book-form" method="post" action="/dat-lich" style="grid-template-columns:1fr">
+        <input name="name" placeholder="Họ và tên" required style="border:1px solid #e5d5a8">
+        <input name="phone" placeholder="Số điện thoại" required style="border:1px solid #e5d5a8">
+        <select name="service" style="border:1px solid #e5d5a8">
+          <option>Chọn dịch vụ</option>
+          <% site.combos.forEach(function(c){ %><option><%= c.name %> - <%= c.price %></option><% }) %>
+        </select>
+        <textarea name="note" rows="4" placeholder="Nội dung" style="border:1px solid #e5d5a8"></textarea>
+        <button type="submit">GỬI LIÊN HỆ</button>
+      </form>
+    </div>
+  </div>
+  <iframe class="map" loading="lazy" src="https://www.google.com/maps?q=27A+H%E1%BB%93+H%E1%BA%A3o+H%E1%BB%9Bn,+C%E1%BA%A7u+%C3%94ng+L%C3%A3nh,+H%E1%BB%93+Ch%C3%AD+Minh&output=embed" title="Bản đồ Full House Spa"></iframe>
+</div></section>
+<%- include('partials/footer') %>

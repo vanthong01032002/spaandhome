@@ -1,6 +1,6 @@
-# SPA AND HOME
+# Full House Spa
 
-Website Node.js + Express + EJS.
+Website Node.js + Express + EJS, giao diện theo fullhousespa.com.
 
 ## Chạy local
 ```bash
@@ -13,4 +13,6 @@ Mở http://localhost:3000
 - `/` Trang chủ
 - `/gioi-thieu` Giới thiệu
 - `/dich-vu` Dịch vụ
+- `/album` Album
+- `/tin-tuc` Blog
 - `/lien-he` Liên hệ

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title><%= title %> | Full House Spa</title>
+<meta name="description" content="Full House Spa Quận 1 – Thiên đường gội đầu dưỡng sinh thảo dược, massage trị liệu đẩy hàn chuyên sâu và dịch vụ làm nail design chuẩn gu.">
+<link rel="icon" href="/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css?v=2">
+</head>
+<body>
+<div class="topbar"><div class="container">
+  <span>Địa chỉ: <%= site.address %></span>
+  <span>Hotline: <a href="tel:<%= site.hotlineRaw %>"><%= site.hotline %></a></span>
+</div></div>
+<header class="site"><div class="container">
+  <a class="logo" href="/"><img src="/images/logo.png" alt="Full House Spa"></a>
+  <button class="burger" onclick="document.querySelector('nav.main').classList.toggle('open')" aria-label="Menu">☰</button>
+  <nav class="main">
+    <a href="/">Trang chủ</a>
+    <a href="/gioi-thieu">Giới thiệu</a>
+    <div class="has-sub"><a href="/dich-vu">Dịch vụ ▾</a>
+      <div class="sub">
+        <a href="/dich-vu">Gội Đầu Dưỡng Sinh</a>
+        <a href="/dich-vu">Massage</a>
+        <a href="/dich-vu">Hair Removal</a>
+        <a href="/dich-vu">Nail Extention</a>
+        <a href="/dich-vu">Nail Design</a>
+        <a href="/dich-vu">Nail Service</a>
+        <a href="/dich-vu">Dịch Vụ Khác</a>
+        <a href="/dich-vu">Trị Liệu</a>
+      </div>
+    </div>
+    <a href="/album">Album</a>
+    <a href="/tin-tuc">Blog</a>
+    <a href="/lien-he">Liên hệ</a>
+    <span class="flags">
+      <img src="/images/flag_vn.png" alt="Tiếng Việt" title="Tiếng Việt">
+      <img src="/images/flag_us.png" alt="Tiếng Anh" title="Tiếng Anh">
+      <img src="/images/flag_china.png" alt="Tiếng Trung" title="Tiếng Trung">
+      <img src="/images/flag_korea.png" alt="Tiếng Hàn" title="Tiếng Hàn">
+      <img src="/images/flag_japan.png" alt="Tiếng Nhật" title="Tiếng Nhật">
+    </span>
+    <a class="btn-book" href="/lien-he">Đặt lịch ngay</a>
+  </nav>
+</div></header>

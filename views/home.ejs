@@ -1,5 +1,116 @@
-<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><%=title%></title><link rel="stylesheet" href="/css/style.css?v=1"></head>
-<body><header><a class="logo" href="/">SPA <span>AND HOME</span></a><nav><a href="/">Trang chủ</a><a href="/gioi-thieu">Giới thiệu</a><a href="/dich-vu">Dịch vụ</a><a href="/lien-he">Liên hệ</a></nav></header>
-<section class="hero"><p class="kicker">Thư giãn · Chăm sóc · Tại nhà</p><h1>SPA AND HOME</h1><p>Không gian thư giãn nhẹ nhàng, dịch vụ chăm sóc tận tâm.</p><a class="btn" href="/lien-he">Đặt lịch ngay</a></section>
-<section class="cards"><article><h2>Massage thư giãn</h2><p>Thả lỏng cơ thể, giảm căng thẳng sau ngày dài.</p></article><article><h2>Chăm sóc da</h2><p>Liệu trình nhẹ nhàng, phù hợp từng làn da.</p></article><article><h2>Dịch vụ tại nhà</h2><p>Chăm sóc tiện lợi ngay tại không gian của bạn.</p></article></section>
-<footer>© SPA AND HOME · Design by <a href="https://tekora.id.vn" target="_blank" rel="noopener">Tekora</a></footer></body></html>
+<%- include('partials/header') %>
+<div class="hero"><img src="/images/banner-hero.png" alt="Full House Spa"></div>
+
+<section class="about"><div class="container"><div class="about-grid">
+  <div class="about-img"><img src="/images/gioi-thieu.jpg" alt="Về chúng tôi - Full House Spa"></div>
+  <div>
+    <div class="sec-kicker">Về chúng tôi</div>
+    <h2>Full House Spa</h2>
+    <p class="quote">“Chúng tôi chuyên dịch vụ spa dưỡng sinh thư giản”</p>
+    <p>Full House Spa Quận 1 – Thiên đường gội đầu dưỡng sinh thảo dược, massage trị liệu đẩy hàn chuyên sâu và dịch vụ làm nail design chuẩn gu, mang đến trải nghiệm thư giãn trọn vẹn với mức giá tốt nhất.</p>
+    <a class="btn" href="/gioi-thieu">Xem Thêm</a>
+    <div class="about-info">
+      <p><b>Địa Chỉ:</b> <%= site.address %></p>
+      <p><b>Điện Thoại:</b> <a href="tel:<%= site.hotlineRaw %>"><%= site.hotline %></a></p>
+    </div>
+  </div>
+</div></div></section>
+
+<section><div class="container">
+  <div class="sec-head">
+    <div class="sec-kicker">Full House Spa</div>
+    <h2>Dịch Vụ Nổi Bật</h2>
+    <p>“ Một số hình ảnh được chúng tôi ghi lại trong quá trình hoạt động của spa chúng tôi”</p>
+  </div>
+  <div class="svc-rail">
+    <% site.services.forEach(function(s){ %>
+    <article class="svc-card">
+      <img src="<%= s.img %>" alt="<%= s.name %>" loading="lazy">
+      <div class="svc-body">
+        <h3><%= s.name %></h3>
+        <% if(s.desc){ %><p class="svc-desc"><%= s.desc %></p><% } %>
+        <p class="svc-price"><span>Giá:</span> <%= s.price %></p>
+      </div>
+    </article>
+    <% }) %>
+  </div>
+</div></section>
+
+<section class="combo"><div class="container">
+  <div class="sec-head">
+    <div class="sec-kicker">Full House Spa</div>
+    <h2>combo Ưu Đãi</h2>
+    <p>“ Một số dịch vụ của spa chúng tôi đang hoạt động hiện nay trên thị trường mà bạn quan tâm ”</p>
+  </div>
+  <div class="combo-grid">
+    <% site.combos.forEach(function(c){ %>
+    <article class="combo-card">
+      <h3><%= c.name %></h3>
+      <p class="combo-price"><%= c.price %><small>/ <%= c.time %></small></p>
+      <ul><% c.steps.forEach(function(st){ %><li><%= st %></li><% }) %></ul>
+    </article>
+    <% }) %>
+  </div>
+</div></section>
+
+<section><div class="container">
+  <div class="sec-head">
+    <div class="sec-kicker">Full House Spa</div>
+    <h2>Bảng Giá Dịch Vụ</h2>
+    <p>“Các chương trình khuyến mãi được chúng tôi liên tục cập nhật trong thời gian qua”</p>
+  </div>
+  <div class="price-wrap">
+    <% site.services.slice(0,12).forEach(function(s){ %>
+    <div class="price-row"><span><%= s.name %></span><b><%= s.price %></b></div>
+    <% }) %>
+  </div>
+</div></section>
+
+<section class="training"><div class="container">
+  <div class="sec-kicker">Full House Spa</div>
+  <h2>Đào tạo học viên</h2>
+  <p>“ Chúng ta vẫn biết rằng, làm việc với một đoạn văn bản dễ đọc và rõ nghĩa dễ gây rối trí và cản trở việc tập trung vào yếu tố trình bày văn bản có ưu điểm hơn so với đoạn văn bản chỉ gồm nội dung kiểu Nội dung, nội dung, nội dung là nó khiến văn bản ... “</p>
+  <div class="train-grid">
+    <div class="train-item">Giảng viên kèm trực tiếp</div>
+    <div class="train-item">Tay nghề chuyên nghiệp</div>
+    <div class="train-item">Giá phù hợp</div>
+    <div class="train-item">Dịch vụ chất lượng</div>
+  </div>
+  <a class="btn btn-gold" href="/lien-he">ĐĂNG KÝ NGAY</a>
+</div></section>
+
+<section><div class="container">
+  <div class="sec-head">
+    <div class="sec-kicker">Full House Spa</div>
+    <h2>Blog Khuyến Mãi</h2>
+    <p>“ Các chương trình khuyến mãi được chúng tôi liên tục cập nhật trong thời gian qua ”</p>
+  </div>
+  <div class="blog-grid">
+    <% site.posts.slice(0,4).forEach(function(p){ %>
+    <article class="blog-card">
+      <img src="<%= p.img %>" alt="<%= p.title %>" loading="lazy">
+      <div class="blog-body">
+        <div class="blog-meta"><span><%= p.cat %></span><span><%= p.date %></span></div>
+        <h3><%= p.title %></h3>
+      </div>
+    </article>
+    <% }) %>
+  </div>
+</div></section>
+
+<section class="booking" id="dat-lich"><div class="container">
+  <h2>ĐẶT LỊCH HẸN</h2>
+  <p class="sub-t">Hãy để lại thông tin để được tư vấn tư vấn sớm nhất theo yêu cầu!</p>
+  <form class="book-form" method="post" action="/dat-lich">
+    <input name="name" placeholder="Họ và tên" required>
+    <input name="phone" placeholder="Số điện thoại" required>
+    <select name="service" class="full">
+      <option>Chọn dịch vụ</option>
+      <% site.combos.forEach(function(c){ %><option><%= c.name %> - <%= c.price %></option><% }) %>
+      <% site.services.slice(0,8).forEach(function(s){ %><option><%= s.name %> - <%= s.price %></option><% }) %>
+    </select>
+    <textarea name="note" class="full" rows="3" placeholder="Nội dung"></textarea>
+    <button type="submit">ĐẶT LỊCH NGAY</button>
+  </form>
+</div></section>
+<%- include('partials/footer') %>
