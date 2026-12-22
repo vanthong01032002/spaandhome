@@ -1,20 +1,21 @@
 require('./scripts/restore-images');
 const express = require('express');
 const path = require('path');
-const site = require('./data/site');
+const fs = require('fs');
 const app = express();
 const PORT = process.env.PORT || 3000;
-app.set('view engine', 'ejs');
-app.set('views', path.join(__dirname, 'views'));
-app.use(express.static(path.join(__dirname, 'public'), { maxAge: '7d' }));
 app.use(express.urlencoded({ extended: true }));
-app.use((req, res, next) => { res.locals.site = site; next(); });
-app.get('/', (req, res) => res.render('home', { title: 'Full House Spa' }));
-app.get('/gioi-thieu', (req, res) => res.render('gioi-thieu', { title: 'Giới thiệu' }));
-app.get('/dich-vu', (req, res) => res.render('dich-vu', { title: 'Dịch vụ' }));
-app.get('/album', (req, res) => res.render('album', { title: 'Album' }));
-app.get('/tin-tuc', (req, res) => res.render('tin-tuc', { title: 'Blog' }));
-app.get('/lien-he', (req, res) => res.render('lien-he', { title: 'Liên hệ' }));
-app.post('/dat-lich', (req, res) => res.send('<script>alert("Cảm ơn bạn đã đặt lịch! Full House Spa sẽ liên hệ lại sớm nhất.");location.href="/"</script>'));
-app.use((req, res) => res.status(404).send('404'));
+app.use(express.json());
+app.use(express.static(path.join(__dirname, 'public'), { maxAge: '7d' }));
+const pagesDir = path.join(__dirname, 'pages');
+function sendPage(res, slug) {
+  const file = path.join(pagesDir, slug + '.html');
+  if (fs.existsSync(file)) return res.sendFile(file);
+  return res.status(404).send('404');
+}
+app.get('/', (req, res) => sendPage(res, 'index'));
+app.get('/:slug', (req, res) => sendPage(res, req.params.slug));
+app.post('*', (req, res) => {
+  res.send('<script>alert("Cảm ơn bạn đã liên hệ! Full House Spa sẽ phản hồi sớm nhất.");history.back();</script>');
+});
 app.listen(PORT, () => console.log('Full House Spa http://localhost:' + PORT));
