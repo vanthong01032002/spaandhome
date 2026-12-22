@@ -1,0 +1,11 @@
+const express=require('express');const path=require('path');
+const app=express();const PORT=process.env.PORT||3000;
+app.set('view engine','ejs');app.set('views',path.join(__dirname,'views'));
+app.use(express.static(path.join(__dirname,'public'),{maxAge:'7d'}));
+app.use(express.urlencoded({extended:true}));
+app.get('/',(req,res)=>res.render('home',{title:'SPA AND HOME'}));
+app.get('/gioi-thieu',(req,res)=>res.render('page',{title:'Giới thiệu'}));
+app.get('/dich-vu',(req,res)=>res.render('page',{title:'Dịch vụ'}));
+app.get('/lien-he',(req,res)=>res.render('page',{title:'Liên hệ'}));
+app.use((req,res)=>res.status(404).send('404'));
+app.listen(PORT,()=>console.log('SPA AND HOME http://localhost:'+PORT));

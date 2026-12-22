@@ -1,0 +1,1 @@
+{"name":"spaandhome","version":"1.0.0","description":"Spa and Home website","main":"app.js","scripts":{"start":"node app.js"},"engines":{"node":">=20"},"dependencies":{"express":"^4.19.2","ejs":"^3.1.10"}}
