@@ -2055,45 +2055,33 @@
 .feedback .fb-ava{width:68px;height:68px;font-size:27px}
 }
 </style>
+<style>
+.feedback .fb-sub{color:#8a7460;margin:-18px 0 40px}
+.feedback .fb-grid{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));max-width:1020px;margin:0 auto;gap:30px}
+.feedback .fb-card{position:relative;background:#fffdf8;border:1px solid #d8c491;border-radius:28px;padding:36px 34px;box-shadow:0 14px 34px rgba(84,39,9,.10)}
+.feedback .fb-card:before{content:"";position:absolute;inset:9px;border:1px solid rgba(216,196,145,.55);border-radius:21px;pointer-events:none}
+.feedback .fb-top{display:flex;gap:18px;align-items:center;margin-bottom:18px}
+.feedback .fb-ava{width:68px;height:68px;flex:none;margin:0}
+.feedback .fb-name{margin:0 0 4px}
+.feedback .fb-meta{margin:0;color:#8a7460;font-size:13.5px}
+.feedback .fb-stars{color:#D6A73C;letter-spacing:3px;margin-top:6px}
+</style>
 <section class="feedback">
  <div class="fb-inner">
   <div class="fb-head">
    <p class="fb-kicker">Spa 24/7 Home Massage</p>
    <h2>Khách Hàng Đánh Giá</h2>
+   <p class="fb-sub">Những đánh giá thật từ khách hàng trên Google</p>
   </div>
   <div class="fb-grid">
-   <div class="fb-item">
-    <div class="fb-google">
-     <div class="fb-g-top"><span class="fb-g-back">&#8592;</span> SPA 24/7 HOME MASSAGE</div>
-     <div class="fb-g-tabs"><span>Tổng quan</span><span class="on">Bài đánh giá</span></div>
-     <div class="fb-g-user"><span class="fb-g-ava">B</span><div><div class="fb-g-name">Bee Apple</div><div class="fb-g-sub">12 bài đánh giá · 8 ảnh</div></div></div>
-     <div class="fb-stars">&#9733;&#9733;&#9733;&#9733;&#9733;<small>3 ngày trước</small></div>
-     <p class="fb-g-text">Tiệm massage trị liệu bằng điện rất chuyên nghiệp, thiết bị hiện đại và an toàn. Sau buổi trị liệu, cơ thể nhẹ nhõm, giảm đau rõ rệt. Nhân viên tận tình, không gian sạch sẽ, rất đáng để quay lại.</p>
-     <div class="fb-g-actions"><span>&#128077; Thích</span><span>&#8599; Chia sẻ</span></div>
-    </div>
-    <div class="fb-quote">
-     <span class="fb-ava">B</span>
-     <span class="fb-mark">&ldquo;</span>
-     <h3 class="fb-name">Bee Apple</h3>
-     <p class="fb-text">Tiệm massage trị liệu bằng điện rất chuyên nghiệp, thiết bị hiện đại và an toàn. Sau buổi trị liệu, cơ thể nhẹ nhõm, giảm đau rõ rệt. Nhân viên tận tình, không gian sạch sẽ, rất đáng để quay lại.</p>
-    </div>
-   </div>
-   <div class="fb-item">
-    <div class="fb-google">
-     <div class="fb-g-top"><span class="fb-g-back">&#8592;</span> SPA 24/7 HOME MASSAGE</div>
-     <div class="fb-g-tabs"><span>Tổng quan</span><span class="on">Bài đánh giá</span></div>
-     <div class="fb-g-user"><span class="fb-g-ava">L</span><div><div class="fb-g-name">Little Linh</div><div class="fb-g-sub">Local Guide · 7 bài đánh giá</div></div></div>
-     <div class="fb-stars">&#9733;&#9733;&#9733;&#9733;&#9733;<small>3 ngày trước</small></div>
-     <p class="fb-g-text">Trải nghiệm mới lạ, dịch vụ tốt, ktv chu đáo</p>
-     <div class="fb-g-actions"><span>&#128077; Thích</span><span>&#8599; Chia sẻ</span></div>
-    </div>
-    <div class="fb-quote">
-     <span class="fb-ava">L</span>
-     <span class="fb-mark">&ldquo;</span>
-     <h3 class="fb-name">Little Linh</h3>
-     <p class="fb-text">Trải nghiệm mới lạ, dịch vụ tốt, ktv chu đáo</p>
-    </div>
-   </div>
+   <article class="fb-card">
+    <div class="fb-top"><span class="fb-ava">B</span><div><h3 class="fb-name">Bee Apple</h3><p class="fb-meta">12 bài đánh giá · 8 ảnh · 3 ngày trước</p><div class="fb-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div>
+    <p class="fb-text">Tiệm massage trị liệu bằng điện rất chuyên nghiệp, thiết bị hiện đại và an toàn. Sau buổi trị liệu, cơ thể nhẹ nhõm, giảm đau rõ rệt. Nhân viên tận tình, không gian sạch sẽ, rất đáng để quay lại.</p>
+   </article>
+   <article class="fb-card">
+    <div class="fb-top"><span class="fb-ava">L</span><div><h3 class="fb-name">Little Linh</h3><p class="fb-meta">Local Guide · 7 bài đánh giá · 3 ngày trước</p><div class="fb-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div>
+    <p class="fb-text">Trải nghiệm mới lạ, dịch vụ tốt, ktv chu đáo</p>
+   </article>
   </div>
  </div>
 </section>
