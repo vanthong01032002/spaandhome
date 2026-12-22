@@ -2057,7 +2057,7 @@
 </style>
 <style>
 .feedback .fb-sub{color:#8a7460;margin:-18px 0 40px}
-.feedback .fb-grid{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));max-width:1020px;margin:0 auto;gap:30px}
+.feedback .fb-grid{grid-template-columns:repeat(3,1fr);max-width:1240px;margin:0 auto;gap:30px}
 .feedback .fb-card{position:relative;background:#fffdf8;border:1px solid #d8c491;border-radius:28px;padding:36px 34px;box-shadow:0 14px 34px rgba(84,39,9,.10)}
 .feedback .fb-card:before{content:"";position:absolute;inset:9px;border:1px solid rgba(216,196,145,.55);border-radius:21px;pointer-events:none}
 .feedback .fb-top{display:flex;gap:18px;align-items:center;margin-bottom:18px}
@@ -2065,6 +2065,7 @@
 .feedback .fb-name{margin:0 0 4px}
 .feedback .fb-meta{margin:0;color:#8a7460;font-size:13.5px}
 .feedback .fb-stars{color:#D6A73C;letter-spacing:3px;margin-top:6px}
+@media(max-width:1024px){.feedback .fb-grid{grid-template-columns:1fr}}
 </style>
 <section class="feedback">
  <div class="fb-inner">
@@ -2081,6 +2082,10 @@
    <article class="fb-card">
     <div class="fb-top"><span class="fb-ava">L</span><div><h3 class="fb-name">Little Linh</h3><p class="fb-meta">Local Guide · 7 bài đánh giá · 3 ngày trước</p><div class="fb-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div>
     <p class="fb-text">Trải nghiệm mới lạ, dịch vụ tốt, ktv chu đáo</p>
+   </article>
+   <article class="fb-card fb-cta">
+    <div class="fb-top"><span class="fb-ava">G</span><div><h3 class="fb-name">Đánh giá trên Google</h3><p class="fb-meta">SPA 24/7 HOME MASSAGE</p><div class="fb-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div>
+    <p class="fb-text">Cảm ơn quý khách đã tin tưởng và để lại đánh giá. Mỗi phản hồi là động lực để Spa 24/7 Home Massage phục vụ chu đáo hơn mỗi ngày.</p>
    </article>
   </div>
  </div>
