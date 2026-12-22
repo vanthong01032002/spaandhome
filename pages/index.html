@@ -486,7 +486,52 @@
  </div>
  </div>
 
-  <section class="dich-vu">
+ 
+<!-- ===== VIDEO CHỮA LÀNH (thêm 22/12/2026) =====
+     VIDEO_URL: thay link YouTube placeholder bên dưới bằng link video thật của Thông. -->
+<style>
+.video-chua-lanh{position:relative;padding:84px 0 96px;overflow:hidden;background:#FBF5DF;background-image:radial-gradient(ellipse 70% 46% at 88% -6%,rgba(214,167,60,.16),transparent 70%),radial-gradient(ellipse 62% 42% at -8% 108%,rgba(214,167,60,.14),transparent 70%),radial-gradient(ellipse 46% 30% at 104% 88%,rgba(84,39,9,.07),transparent 70%)}
+.video-chua-lanh .vcl-inner{max-width:1180px;margin:0 auto;padding:0 64px}
+.video-chua-lanh .vcl-head{display:flex;align-items:center;gap:26px;margin-bottom:34px}
+.video-chua-lanh .vcl-head h2{margin:0;font-family:"Beautique Display","Playfair Display",serif;font-weight:400;font-size:46px;line-height:1.15;color:#3d2b1f;white-space:nowrap}
+.video-chua-lanh .vcl-line{flex:1;height:2px;background:#D6A73C}
+.video-chua-lanh .vcl-frame{position:relative}
+.video-chua-lanh .vcl-frame::before{content:"";position:absolute;top:-58px;left:-46px;right:-46px;bottom:72px;border:2px solid #D6A73C;border-top:0;pointer-events:none}
+.video-chua-lanh .vcl-frame::after{content:"";position:absolute;top:-58px;left:-46px;width:44px;height:2px;background:#D6A73C;pointer-events:none}
+.video-chua-lanh .vcl-video{position:relative;display:block;aspect-ratio:16/9;background:#000;overflow:hidden}
+.video-chua-lanh .vcl-video img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.video-chua-lanh .vcl-video:hover img{transform:scale(1.03)}
+.video-chua-lanh .vcl-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:rgba(84,39,9,.55);border:2px solid rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center;transition:background .3s ease}
+.video-chua-lanh .vcl-video:hover .vcl-play{background:rgba(214,167,60,.85)}
+.video-chua-lanh .vcl-play svg{margin-left:5px}
+@media(max-width:768px){
+.video-chua-lanh{padding:52px 0 64px}
+.video-chua-lanh .vcl-inner{padding:0 30px}
+.video-chua-lanh .vcl-head{gap:16px;margin-bottom:24px}
+.video-chua-lanh .vcl-head h2{font-size:30px}
+.video-chua-lanh .vcl-frame::before{top:-40px;left:-16px;right:-16px;bottom:44px}
+.video-chua-lanh .vcl-frame::after{top:-40px;left:-16px;width:20px}
+.video-chua-lanh .vcl-play{width:60px;height:60px}
+}
+</style>
+<section class="video-chua-lanh">
+ <div class="vcl-inner">
+  <div class="vcl-head">
+   <h2>Video Chữa Lành</h2>
+   <span class="vcl-line"></span>
+  </div>
+  <div class="vcl-frame">
+   <!-- VIDEO_URL placeholder: https://www.youtube.com/ — thay bằng link video thật -->
+   <a class="vcl-video" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="Xem Video Chữa Lành">
+    <img src="assets/images/video-chua-lanh-poster.jpg" alt="Video Chữa Lành" loading="lazy">
+    <span class="vcl-play"><svg width="30" height="34" viewBox="0 0 30 34" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 2.5v29L28 17 2 2.5Z" fill="#fff"/></svg></span>
+   </a>
+  </div>
+ </div>
+</section>
+<!-- ===== /VIDEO CHỮA LÀNH ===== -->
+
+ <section class="dich-vu">
  <div class="wrap-content">
  <div class="title-main2">
  <h4>Full House Spa</h4>
