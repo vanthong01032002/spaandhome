@@ -16,6 +16,6 @@ function sendPage(res, slug) {
 app.get('/', (req, res) => sendPage(res, 'index'));
 app.get('/:slug', (req, res) => sendPage(res, req.params.slug));
 app.post('*', (req, res) => {
-  res.send('<script>alert("Cảm ơn bạn đã liên hệ! Full House Spa sẽ phản hồi sớm nhất.");history.back();</script>');
+  res.send('<script>alert("Cảm ơn bạn đã liên hệ! SPA 24/7 HOME MASSAGE sẽ phản hồi sớm nhất.");history.back();</script>');
 });
-app.listen(PORT, () => console.log('Full House Spa http://localhost:' + PORT));
+app.listen(PORT, () => console.log('SPA 24/7 HOME MASSAGE http://localhost:' + PORT));
